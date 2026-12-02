@@ -66,3 +66,6 @@ body{margin:0;background:#F3F2EE}
 .site-footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px;margin-top:clamp(72px,9cqi,128px);padding:24px 0 32px;border-top:1px solid #DCDAD3;font-size:14px;line-height:1.5;color:#63625D}
 .footer-name{font-weight:600;letter-spacing:-0.02em;color:#1C1C1A}
 .footer-legal{max-width:52ch}
+
+/* Lockup: el alto del viewBox es la caja de ascendentes (695/1000 em), así que mide lo mismo que el texto que reemplaza */
+.wordmark img,.footer-name img{height:0.695em;width:auto;vertical-align:baseline}
