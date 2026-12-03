@@ -1,0 +1,6 @@
+# GitHub Pages (Jekyll): no publicar los documentos internos del repo.
+exclude:
+  - PROJECT.md
+  - CONTEXT.md
+  - docs
+  - memory
